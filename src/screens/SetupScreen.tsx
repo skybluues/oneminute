@@ -1,6 +1,7 @@
 import { AdBanner } from '../components/AdBanner.tsx'
 import { IncenseCanvas } from '../components/IncenseCanvas.tsx'
 import { ShareButton } from '../components/ShareButton.tsx'
+import { SiteFooter } from '../components/SiteFooter.tsx'
 import type { RoomStatus } from '../lib/sync.ts'
 
 type SetupScreenProps = {
@@ -67,6 +68,7 @@ export function SetupScreen({
           <p className="wait-label">{guestHint(status)}</p>
         )}
         <AdBanner />
+        <SiteFooter />
       </form>
     </div>
   )

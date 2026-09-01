@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#fff4e8" />
+    <meta name="description" content="Privacy policy for Incense, a shared incense timer." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Ma+Shan+Zheng&family=ZCOOL+XiaoWei&display=swap"
+      rel="stylesheet"
+    />
+    <title>Privacy — Incense</title>
+    <style>
+      :root {
+        --paper: #f7ecd8;
+        --ink: #3b2a1c;
+        --ink-soft: #8a6a52;
+        --hand: 'Ma Shan Zheng', 'Noto Serif SC', cursive;
+        --sans: 'ZCOOL XiaoWei', 'Noto Serif SC', serif;
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        margin: 0;
+        min-height: 100%;
+        background: var(--paper);
+        color: var(--ink);
+        font-family: var(--sans);
+        line-height: 1.65;
+      }
+
+      body {
+        padding: 36px 22px 48px;
+      }
+
+      main {
+        max-width: 42rem;
+        margin: 0 auto;
+      }
+
+      h1 {
+        font-family: var(--hand);
+        font-size: clamp(36px, 8vw, 52px);
+        font-weight: 400;
+        letter-spacing: 0.28em;
+        margin: 0 0 8px 0.28em;
+        text-align: center;
+      }
+
+      .updated {
+        margin: 0 0 36px;
+        text-align: center;
+        color: var(--ink-soft);
+        letter-spacing: 0.06em;
+      }
+
+      h2 {
+        font-family: var(--hand);
+        font-size: 26px;
+        font-weight: 400;
+        letter-spacing: 0.12em;
+        margin: 32px 0 10px;
+      }
+
+      p,
+      li {
+        margin: 0 0 12px;
+      }
+
+      ul {
+        padding-left: 1.2em;
+      }
+
+      a {
+        color: var(--ink);
+      }
+
+      footer {
+        margin-top: 40px;
+        text-align: center;
+      }
+
+      footer a {
+        font-family: var(--hand);
+        letter-spacing: 0.18em;
+        text-decoration: none;
+        border-bottom: 1px solid rgba(59, 42, 28, 0.35);
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Privacy</h1>
+      <p class="updated">Last updated September 2, 2026</p>
+
+      <p>
+        This policy describes how Incense (“the site”, “we”) handles information when you use
+        this shared incense timer.
+      </p>
+
+      <h2>What this site does</h2>
+      <p>
+        Incense lets you set a countdown, share a link, and watch a stick of incense burn with
+        other people. There are no accounts and we do not ask for your name, email, or payment
+        details.
+      </p>
+
+      <h2>Information we process</h2>
+      <ul>
+        <li>
+          <strong>Room link.</strong> A random room id is stored in the page URL
+          (<code>?r=</code>) so people you share with can join the same stick.
+        </li>
+        <li>
+          <strong>Room state.</strong> Duration and start time are saved so everyone in the room
+          sees the same burn. This is stored with
+          <a href="https://supabase.com/privacy">Supabase</a>.
+        </li>
+        <li>
+          <strong>Host token.</strong> If you create a room, a token stays in your browser’s
+          <code>localStorage</code> so this device remains the host. It is not put in the share
+          link.
+        </li>
+        <li>
+          <strong>Clock sync.</strong> The site may request the current time from this site’s
+          host or from <a href="https://timeapi.io">timeapi.io</a> so the burn stays aligned
+          across devices.
+        </li>
+      </ul>
+      <p>We do not sell personal information.</p>
+
+      <h2>Advertising</h2>
+      <p>
+        The site may show ads from Google AdSense on the setup and finished screens. Google and
+        its partners may use cookies or similar technologies to show ads, measure them, and
+        (where allowed) personalize them.
+      </p>
+      <ul>
+        <li>
+          How Google uses data:
+          <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>
+        </li>
+        <li>
+          Opt out of personalized ads:
+          <a href="https://adssettings.google.com">adssettings.google.com</a>
+        </li>
+        <li>
+          Google privacy policy:
+          <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>
+        </li>
+      </ul>
+
+      <h2>Cookies and local storage</h2>
+      <p>
+        We use <code>localStorage</code> for the host token described above. AdSense may set
+        cookies in your browser. You can clear site data or block cookies in your browser
+        settings; the host controls for a room may then be lost on that device.
+      </p>
+
+      <h2>Children</h2>
+      <p>
+        This site is not directed at children under 13, and we do not knowingly collect personal
+        information from them.
+      </p>
+
+      <h2>Changes</h2>
+      <p>
+        We may update this policy as the site changes. The date at the top will be revised when
+        we do.
+      </p>
+
+      <h2>Contact</h2>
+      <p>
+        Questions about this policy can be sent to the operator of this site. If ads appear, you
+        can also use the Google links above to manage advertising preferences.
+      </p>
+    </main>
+    <footer>
+      <a href="/">Back to Incense</a>
+    </footer>
+  </body>
+</html>

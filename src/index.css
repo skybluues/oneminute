@@ -249,6 +249,23 @@ button {
   color: var(--ink-soft);
 }
 
+.site-footer {
+  margin-top: 2px;
+}
+
+.site-footer a {
+  font-family: var(--hand);
+  font-size: 16px;
+  letter-spacing: 0.16em;
+  color: var(--ink-soft);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(138, 106, 82, 0.45);
+}
+
+.site-footer a:hover {
+  color: var(--ink);
+}
+
 @media (max-width: 480px) {
   .title {
     top: 20px;

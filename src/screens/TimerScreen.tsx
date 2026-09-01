@@ -1,6 +1,7 @@
 import { AdBanner } from '../components/AdBanner.tsx'
 import { IncenseCanvas } from '../components/IncenseCanvas.tsx'
 import { ShareButton } from '../components/ShareButton.tsx'
+import { SiteFooter } from '../components/SiteFooter.tsx'
 import { useTimer } from '../hooks/useTimer.ts'
 
 type TimerScreenProps = {
@@ -42,6 +43,7 @@ export function TimerScreen({
             </button>
           ) : null}
           <AdBanner />
+          <SiteFooter />
         </div>
       ) : null}
     </div>
